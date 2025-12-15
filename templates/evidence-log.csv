@@ -1,0 +1,4 @@
+Evidence ID,Title/Description,Source/URL,Jurisdiction,Document Type (policy/article/correspondence/data),Date,Chain of Custody,Issue/Requirement IDs,Confidentiality Level,Summary/Key Findings
+EV-001,Example Medical Board Policy,,South Carolina,policy,,,REQ-009,,
+EV-002,Scholarly article on PHMP outcomes,,National,article,,,[REQ-002|REQ-003],,
+EV-003,Program correspondence,,South Carolina,correspondence,,,[REQ-001|REQ-007],,
