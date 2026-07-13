@@ -5,7 +5,7 @@ This repository provides a structured framework to organize evidence and legal c
 ## Repository Layout
 - `docs/` — Narrative guidance on how to assemble and manage the dataset.
 - `templates/` — CSV templates for compliance tracking, evidence logging, and topic analysis.
-- `data/` — Place your actual datasets here (organize per state, keep sensitive data secured/off-repo).
+- `data/` — Place your actual datasets here (organize per state, keep sensitive data secured/off-repo). A starter workspace is available in `data/SC`.
 - `outputs/` — Store generated reports or publication-ready summaries here.
 
 ## Getting Started
