@@ -1,0 +1,12 @@
+Requirement ID,Jurisdiction,Citation,Requirement Summary,Program/Policy Reference,Applicability (Yes/No),Compliance Status (Compliant/Gap/Risk),Evidence Reference,Notes/Remediation Plan
+REQ-001,Federal,HIPAA 45 CFR §164.512,Limits on disclosures without authorization,,Yes,,,
+REQ-002,Federal,42 CFR Part 2,Confidentiality protections for substance use disorder records,,Yes,,,
+REQ-003,Federal,ADA Title I,Reasonable accommodations for qualified individuals with disabilities,,Yes,,,
+REQ-004,Federal,Rehabilitation Act §504,Nondiscrimination in programs receiving federal financial assistance,,Yes,,,
+REQ-005,Federal,45 CFR Part 51,Protection and advocacy for individuals with mental illness,,Yes,,,
+REQ-006,Federal,Civil Rights Act Title VI,Nondiscrimination on the basis of race, color, or national origin,,Yes,,,
+REQ-007,Federal,Constitutional Due Process,Procedural safeguards for liberty and property interests,,Yes,,,
+REQ-008,Federal,Federal Trade Commission Act §5,Unfair or deceptive acts and practices prohibition,,Yes,,,
+REQ-009,State,State Medical Board Policy,Monitoring program standards and disciplinary procedures,,Yes,,,
+REQ-010,State,State Privacy/Confidentiality Statute,Patient confidentiality and consent requirements,,Yes,,,
+REQ-011,State,State Employment/Disability Law,State-level accommodations and nondiscrimination,,Yes,,,
